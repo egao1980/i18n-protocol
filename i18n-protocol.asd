@@ -1,7 +1,7 @@
 (defsystem "i18n-protocol"
   :version "0.1.0"
   :description "CLOS i18n protocol for cl-stack (locales, MessageFormat 2 templating, plural/select, catalogs)"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ()
 
