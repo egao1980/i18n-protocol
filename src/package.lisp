@@ -80,6 +80,19 @@
    #:with-catalog
    #:*message-catalog*
    #:translate
-   #:ntranslate))
+   #:ntranslate
+   #:i18n-missing-message
+   #:i18n-missing-message-key
+   #:i18n-missing-message-context
+   #:i18n-missing-message-catalog
+   #:backend-catalog-message
+   #:catalog-backend
+   #:catalog-message
+   #:message-context-key
+   #:memory-i18n-backend
+   #:memory-catalog
+   #:make-memory-catalog
+   #:memory-catalog-plural-form
+   #:gettext-plural-form))
 
 (in-package #:i18n-protocol)

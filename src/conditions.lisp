@@ -14,3 +14,10 @@
 (define-condition i18n-locale-error (i18n-error) ())
 (define-condition i18n-message-error (i18n-error) ())
 (define-condition i18n-catalog-error (i18n-error) ())
+
+(define-condition i18n-missing-message (i18n-catalog-error)
+  ((key :initarg :key :reader i18n-missing-message-key)
+   (context :initarg :context :initform nil :reader i18n-missing-message-context)
+   (catalog :initarg :catalog :initform nil :reader i18n-missing-message-catalog))
+  (:documentation "0.2.0: TRANSLATE found no KEY (in CONTEXT) in CATALOG.
+Restart USE-VALUE: a pattern to use instead."))
